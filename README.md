@@ -1,8 +1,8 @@
-\# Real-Time Security Operations Center (SOC) Project
+ Real-Time Security Operations Center (SOC) Project
 
 
 
-\## Overview
+ Overview
 
 This project demonstrates a Security Operations Center (SOC) monitoring and investigation workflow using Elasticsearch, Python and Streamlit.
 
@@ -12,7 +12,7 @@ It brings together security event monitoring, suspicious activity detection, inv
 
 
 
-\## Technologies Used
+\ Technologies Used
 
 \- Python
 
@@ -28,7 +28,7 @@ It brings together security event monitoring, suspicious activity detection, inv
 
 
 
-\## Main Features
+\\ Main Features
 
 \- Security event monitoring
 
@@ -46,7 +46,7 @@ It brings together security event monitoring, suspicious activity detection, inv
 
 
 
-\## Internship Task Integration
+\\ Internship Task Integration
 
 1\. Hawk Eye: Network forensics learning and investigation findings.
 
@@ -76,7 +76,7 @@ The APT events are simulated for educational demonstration. This project does no
 
 
 
-\## Run Locally
+\\ Run Locally
 
 
 
